@@ -11,7 +11,7 @@ export async function GET(request: Request) {
       ? parseInt(semesterParam)
       : 1;
 
-    if (semester !== 1 && semester !== 2) {
+    if (semester !== 1 && semester !== 2 && semester !== 3) {
       return NextResponse.json(
         { error: 'Only Semester 1 and 2 are supported' },
         { status: 400 }

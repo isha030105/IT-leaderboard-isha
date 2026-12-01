@@ -8,7 +8,7 @@ interface SemesterToggleProps {
 export default function SemesterToggle({ semester, setSemester }: SemesterToggleProps) {
   return (
     <div className="flex justify-center space-x-1 mb-8 bg-[var(--border)] p-1 rounded-xl w-fit mx-auto sticky top-4 z-10 shadow-xl border border-[var(--border)] backdrop-blur-md bg-opacity-70">
-      {[1, 2].map((sem) => (
+      {[1, 2,3].map((sem) => (
         <button
           key={sem}
           onClick={() => setSemester(sem)}
